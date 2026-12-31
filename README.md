@@ -5,42 +5,39 @@
 <a href="https://github.com/MrAdnanAkbar/local-transfer/raw/main/download/LocalTransfer.exe"><img src="images/windows.png" alt="Download for Windows" width="270"></a>
 </p>
 
-<p align="center">Version 1.0.1. These buttons always give the newest version.</p>
+<p align="center"><b>Version 1.0.1</b> · Free · No sign-up · Uses no internet data<br>These buttons always give the newest version.</p>
 
-## Install on Android
+<img src="images/features.png" alt="Original quality, whole folders, shared clipboard, browse devices, sorted files, private transfers" width="100%">
 
-1. Tap **Download for Android**. If the browser warns about the file type, choose **Download anyway**.
-2. Open the downloaded file. If the phone asks, allow your browser to **install unknown apps**.
-3. Tap **Install**, then open the app and choose **Allow all** for files.
+<img src="images/steps.png" alt="Open the app on both devices, scan the QR code, choose what to send" width="100%">
 
-Google Play Protect may show a warning because the app is not on the Play Store yet.
+<table><tr>
+<td width="72%"><img src="images/pc.webp" alt="Local Transfer on Windows, sending files to a phone"></td>
+<td width="28%"><img src="images/phone.webp" alt="Local Transfer on Android, receiving files"></td>
+</tr></table>
 
-## Install on Windows
+## Install
 
-1. Click **Download for Windows** and open the file. There is no setup.
-2. If Windows shows "Windows protected your PC", click **More info**, then **Run anyway**. It appears because the app is new and not signed yet.
+<details open><summary><b>Android</b> (7 or newer, 9.5 MB)</summary>
+
+1. Tap **Download for Android** above and open the downloaded file.
+2. If the phone asks, allow your browser to **install unknown apps**.
+3. Tap **Install**, open the app, then choose **Allow all** for files.
+
+Your phone may show a warning because the app is not on the Play Store yet.
+</details>
+
+<details open><summary><b>Windows</b> (10 or 11, 64-bit, 21 MB)</summary>
+
+1. Click **Download for Windows** above and open the file. There is no setup.
+2. If you see "Windows protected your PC", click **More info**, then **Run anyway**. Windows shows this for new apps that are not signed yet.
 3. If the firewall asks, allow **Private networks** so your phone can find the PC.
+</details>
 
-## How to use it
+**No app on the other device?** Scan the QR code with its normal camera and use the browser.
 
-1. Connect both devices to the same WiFi and open the app on each.
-2. Scan the QR code, or type the 6-digit code.
-3. Pick your files. They go only to the device you choose.
-
-## What it does
-
-- Sends photos, videos, documents, apps and whole folders in original quality.
-- Lets connected devices browse each other's files, after you allow it.
-- Copies text on one device and pastes it on the other with one click.
-- Sorts received files by type in one folder.
-- Uses no internet data or cloud: files go straight from device to device.
-
-A device without the app can use its browser. Scan the QR code with the normal camera.
-
-## Update
-
-Download again from this page and install over the old version. Your settings stay.
+**Updating?** Download again and install over the old version. Your settings stay.
 
 ---
 
-Developed by Mahar Adnan Akbar
+<p align="center"><img src="images/icon.svg" width="44" alt=""><br><b>Developed by Mahar Adnan Akbar</b></p>
