@@ -1,11 +1,11 @@
 <p align="center"><a href="https://mradnanakbar.github.io/local-transfer/"><img src="images/banner.png" alt="Local Transfer: send anything between your PC and phone" width="100%"></a></p>
 
 <p align="center">
-<a href="https://github.com/MrAdnanAkbar/local-transfer/raw/main/download/LocalTransfer-1.0.3.apk"><img src="images/android.png" alt="Download for Android" width="270"></a>
-<a href="https://github.com/MrAdnanAkbar/local-transfer/raw/main/download/LocalTransfer-1.0.3.exe"><img src="images/windows.png" alt="Download for Windows" width="270"></a>
+<a href="https://github.com/MrAdnanAkbar/local-transfer/raw/main/download/LocalTransfer-1.0.4.apk"><img src="images/android.png" alt="Download for Android" width="270"></a>
+<a href="https://github.com/MrAdnanAkbar/local-transfer/raw/main/download/LocalTransfer-1.0.4.exe"><img src="images/windows.png" alt="Download for Windows" width="270"></a>
 </p>
 
-<p align="center"><b>Android and Windows: Version 1.0.3</b> · Free · No sign-up · Uses no internet data to transfer<br>These buttons always give the newest version.</p>
+<p align="center"><b>Android and Windows: Version 1.0.4</b> · Free · No sign-up · Uses no internet data to transfer<br>These buttons always give the newest version.</p>
 
 <img src="images/features.png" alt="Original quality, whole folders, shared clipboard, browse devices, sorted files, private transfers" width="100%">
 
