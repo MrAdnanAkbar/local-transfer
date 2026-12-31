@@ -5,7 +5,7 @@
 <a href="https://github.com/MrAdnanAkbar/local-transfer/raw/main/download/LocalTransfer.exe"><img src="images/windows.png" alt="Download for Windows" width="270"></a>
 </p>
 
-<p align="center"><b>Version 1.0.1</b> · Free · No sign-up · Uses no internet data<br>These buttons always give the newest version.</p>
+<p align="center"><b>Version 1.0.2</b> · Free · No sign-up · Uses no internet data to transfer<br>These buttons always give the newest version.</p>
 
 <img src="images/features.png" alt="Original quality, whole folders, shared clipboard, browse devices, sorted files, private transfers" width="100%">
 
@@ -18,7 +18,7 @@
 
 ## Install
 
-<details open><summary><b>Android</b> (7 or newer, 9.5 MB)</summary>
+<details open><summary><b>Android</b> (7 or newer, 9.7 MB)</summary>
 
 1. Tap **Download for Android** above and open the downloaded file.
 2. If the phone asks, allow your browser to **install unknown apps**.
@@ -27,16 +27,20 @@
 Your phone may show a warning because the app is not on the Play Store yet.
 </details>
 
-<details open><summary><b>Windows</b> (10 or 11, 64-bit, 21 MB)</summary>
+<details open><summary><b>Windows</b> (10 or 11, 64-bit, 22 MB)</summary>
 
 1. Click **Download for Windows** above and open the file. There is no setup.
 2. If you see "Windows protected your PC", click **More info**, then **Run anyway**. Windows shows this for new apps that are not signed yet.
 3. If the firewall asks, allow **Private networks** so your phone can find the PC.
 </details>
 
+**No WiFi?** Turn on one phone's hotspot and connect the other device to it. You can share files the same way, with or without a data package.
+
+**Many devices?** Connect several phones and PCs with the same code and send to them at the same time.
+
 **No app on the other device?** Scan the QR code with its normal camera and use the browser.
 
-**Updating?** Download again and install over the old version. Your settings stay.
+**Updating?** Download again and install over the old version. Your settings stay. From version 1.0.2, the app tells you when a new version is ready.
 
 ---
 
