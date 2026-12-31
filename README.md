@@ -18,7 +18,7 @@
 
 ## Install
 
-<details open><summary><b>Android</b> (7 or newer, 9.7 MB)</summary>
+<details open><summary><b>Android</b> (7 or newer, 7.7 MB)</summary>
 
 1. Tap **Download for Android** above and open the downloaded file.
 2. If the phone asks, allow your browser to **install unknown apps**.
@@ -27,7 +27,7 @@
 Your phone may show a warning because the app is not on the Play Store yet.
 </details>
 
-<details open><summary><b>Windows</b> (10 or 11, 64-bit, 22 MB)</summary>
+<details open><summary><b>Windows</b> (10 or 11, 64-bit, 18.9 MB)</summary>
 
 1. Click **Download for Windows** above and open the file. Its icon then shows on your desktop and in the Start menu.
 2. If you see "Windows protected your PC", click **More info**, then **Run anyway**. Windows shows this for new apps that are not signed yet.

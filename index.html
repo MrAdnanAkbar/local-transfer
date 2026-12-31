@@ -48,6 +48,7 @@ h1 .l>span{display:inline-block}
 .b small{font-weight:600;font-size:14px;opacity:.88}
 .b svg{width:36px;height:36px;flex:none;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 .b svg .a{animation:drop 1.800s var(--e) infinite}@keyframes drop{0%{transform:translateY(-4px);opacity:0}35%,75%{transform:none;opacity:1}100%{transform:translateY(3px);opacity:0}}
+.b:before{content:"";position:absolute;inset:0;background:#fff4;transform:scaleX(var(--g,0));transform-origin:0 50%;transition:transform .3s linear;opacity:0}.b.busy:before{opacity:1}.b>*{position:relative}.b.busy{cursor:progress}.b.busy u{font-variant-numeric:tabular-nums;white-space:nowrap}.hush{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
 .b:hover{transform:translateY(-4px);filter:brightness(1.07)}.b:active{transform:scale(.98)}
 .gold{background:linear-gradient(#FFD676,#FF9F1A);color:#0B1233;box-shadow:inset 0 1px 0 #fff9,0 18px 40px -14px #ff9f1a99}
 .blue{background:linear-gradient(145deg,#6B85FF,#2540EA);color:#fff;box-shadow:inset 0 1px 0 #fff6,0 18px 40px -14px #000a}
@@ -179,10 +180,10 @@ footer{padding-top:60px}.foot{grid-template-columns:1fr 1fr;gap:34px 20px}.sign{
 <div class="hold r"><div class="phone"><div class="shot"><img src="images/connect.webp" width="620" height="1341" loading="lazy" alt="The app on a phone, showing its QR code and 6-digit code"></div></div></div></div></section>
 
 <section class="inst" id="install"><div class="w"><h2>Get it on both devices</h2><p class="sub r">The newest version is 1.0.4. This page always has the latest one, so save the link.</p>
-<div class="two"><div class="card r"><div class="hd"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="12" y="3" width="24" height="42" rx="7.500" fill="url(#gW)"/><rect x="14.500" y="6" width="19" height="36" rx="5" fill="url(#gD)"/><path d="M14.500 29l19-14v22a5 5 0 0 1-5 5h-9a5 5 0 0 1-5-5z" fill="url(#gB)"/><rect x="20.500" y="8" width="7" height="2.400" rx="1.200" fill="#fff"/><path d="M20.500 38.500h7" stroke="#fff" stroke-width="2" stroke-linecap="round"/></svg><div><h3>Android</h3><p>Android 7 or newer, 9.7 MB</p></div></div>
+<div class="two"><div class="card r"><div class="hd"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="12" y="3" width="24" height="42" rx="7.500" fill="url(#gW)"/><rect x="14.500" y="6" width="19" height="36" rx="5" fill="url(#gD)"/><path d="M14.500 29l19-14v22a5 5 0 0 1-5 5h-9a5 5 0 0 1-5-5z" fill="url(#gB)"/><rect x="20.500" y="8" width="7" height="2.400" rx="1.200" fill="#fff"/><path d="M20.500 38.500h7" stroke="#fff" stroke-width="2" stroke-linecap="round"/></svg><div><h3>Android</h3><p>Android 7 or newer, 7.7 MB</p></div></div>
 <ol><li>Tap the button below and open the downloaded file.</li><li>If the phone asks, allow your browser to install unknown apps.</li><li>Tap Install, open the app, then choose Allow all for files.</li></ol>
 <p class="why">Your phone may show a warning because the app is not on the Play Store yet.</p><a class="b gold" href="download/LocalTransfer-1.0.4.apk" download><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M11 18.500h2"/><path class="a" d="M12 6.500v7m-3-3 3 3 3-3"/></svg><span><u>Download for Android</u><small>Android 7 or newer</small><em>Version 1.0.4</em></span></a></div>
-<div class="card r" style="--i:1"><div class="hd"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M19 34h10l1.500 7h-13z" fill="#8C9BE0"/><rect x="12.500" y="39.500" width="23" height="4" rx="2" fill="url(#gW)"/><rect x="3" y="6" width="42" height="29.500" rx="6.500" fill="url(#gW)"/><rect x="5.500" y="8.500" width="37" height="24.500" rx="4.500" fill="url(#gD)"/><path d="M5.500 25L42.500 11.500v17A4.500 4.500 0 0 1 38 33H10a4.500 4.500 0 0 1-4.500-4.500z" fill="url(#gB)"/></svg><div><h3>Windows</h3><p>Windows 10 or 11, 64-bit, 22 MB</p></div></div>
+<div class="card r" style="--i:1"><div class="hd"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M19 34h10l1.500 7h-13z" fill="#8C9BE0"/><rect x="12.500" y="39.500" width="23" height="4" rx="2" fill="url(#gW)"/><rect x="3" y="6" width="42" height="29.500" rx="6.500" fill="url(#gW)"/><rect x="5.500" y="8.500" width="37" height="24.500" rx="4.500" fill="url(#gD)"/><path d="M5.500 25L42.500 11.500v17A4.500 4.500 0 0 1 38 33H10a4.500 4.500 0 0 1-4.500-4.500z" fill="url(#gB)"/></svg><div><h3>Windows</h3><p>Windows 10 or 11, 64-bit, 12.1 MB</p></div></div>
 <ol><li>Click the button below and open the file. Its icon then shows on your desktop and in the Start menu.</li><li>If you see “Windows protected your PC”, click More info, then Run anyway.</li><li>If the firewall asks, tick Private and Public, then Allow access.</li></ol>
 <p class="why">Windows shows that message for new apps that are not signed yet.</p><a class="b blue" href="download/LocalTransfer-1.0.4.exe" download><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2.500"/><path d="M8 21h8"/><path class="a" d="M12 6v7m-3-3 3 3 3-3"/></svg><span><u>Download for Windows</u><small>Windows 10 or 11</small><em>Version 1.0.4</em></span></a></div></div>
 <p class="up"><b>Already have it?</b> Download again and install over the old version. Your settings stay. From version 1.0.2, the app tells you when a new version is ready.</p></div></section></main>
@@ -252,4 +253,43 @@ if(!still){requestAnimationFrame(loop);
  new IntersectionObserver(([e])=>{const was=vis;vis=e.isIntersecting;anims.forEach(a=>vis?a.play():a.pause());if(vis&&!was)requestAnimationFrame(loop)}).observe(hero);
  // With a mouse, the PC and phone lean a little towards it.
  if(matchMedia('(hover:hover) and (min-width:1001px)').matches){const ph=scene.querySelector('.phone'),pc=scene.querySelector('.pc');hero.addEventListener('pointermove',e=>{const a=e.clientX/innerWidth-.5,b=e.clientY/innerHeight-.5;pc.style.transform=`rotateY(${a*7}deg) rotateX(${-b*4}deg)`;ph.style.transform=`translate(${a*-16}px,${b*-10}px)`},{passive:true})}}
-}</script></body></html>
+}</script><script>// Faster downloads: the file comes in small pieces from several free hosts at once, so the quickest one does most of the work
+// and a lost piece is asked for again on its own. The result is checked against its SHA-256 before it is saved.
+// If anything is missing or fails, the plain link does the job.
+{const FILES={"apk":{"path":"download/LocalTransfer-1.0.4.apk","size":7657871,"sum":"6a7d0d77d1f932f091ca3950d997469041766db766195cf0c671fce7047ab388","full":"6a7d0d77d1f932f091ca3950d997469041766db766195cf0c671fce7047ab388","type":"application/vnd.android.package-archive","at":"b2f98d3d2a5bde4f6dee15d58125d7f85456ba86"},"exe":{"path":"download/LocalTransfer-1.0.4.exe.gz","size":12067598,"sum":"110ff757e940c057c76bc8fff50b538345fad46c335fb6c073bbc18b1c01f6bc","full":"c089c6cbfacde06137e83153aa4212960659cf6ae8637869659fb457e7ad5f09","gz":1,"type":"application/octet-stream","at":"b2f98d3d2a5bde4f6dee15d58125d7f85456ba86"}},Q=new URLSearchParams(location.search);
+const apart=/; wv\)|FBA[NV]|Instagram|Line\/|iPhone|iPad/.test(navigator.userAgent)||!window.crypto?.subtle||!window.ReadableStream||!window.AbortController;
+const hosts=f=>[location.origin+location.pathname.replace(/[^/]*$/,'')+f.path+'?v='+f.sum.slice(0,8),...(f.at?['https://cdn.jsdelivr.net/gh/MrAdnanAkbar/local-transfer@'+f.at+'/'+f.path,'https://raw.githubusercontent.com/MrAdnanAkbar/local-transfer/'+f.at+'/'+f.path]:[])];
+const PIECE=262144,QUIET=12000;
+function pull(f,show){return new Promise((done,fail)=>{
+ const n=Math.ceil(f.size/PIECE),got=Array(n),busy=Array(n).fill(0),part=new Map;let have=0,left=n,live=0,over=false;const stops=new Set;
+ const end=(e,v)=>{if(over)return;over=true;stops.forEach(c=>c.abort());e?fail(e):done(v)};
+ const tell=()=>{let s=have;const best={};for(const[i,b]of part.values())if(!got[i])best[i]=Math.max(best[i]||0,b);for(const i in best)s+=best[i];show(Math.min(1,s/f.size))};
+ // Next piece: one nobody has, or near the end one that a slower host is still working on.
+ const next=()=>{let k=-1;for(let i=0;i<n;i++)if(!got[i]){if(!busy[i])return i;if(busy[i]<2&&k<0)k=i}return k};
+ const work=async(u)=>{let bad=0;live++;
+  while(!over&&left){const i=next();if(i<0)break;busy[i]++;const c=new AbortController,key={};let t;stops.add(c);const wake=()=>{clearTimeout(t);t=setTimeout(()=>c.abort(),QUIET)};wake();
+   try{const a=i*PIECE,z=Math.min(f.size,a+PIECE),r=await fetch(u,{headers:{Range:`bytes=${a}-${z-1}`},signal:c.signal,credentials:'omit',referrerPolicy:'no-referrer'});
+    if(r.status!=206){c.abort();bad=9;throw 0}
+    const b=new Uint8Array(z-a),rd=r.body.getReader();let o=0;
+    for(;;){const{done:d,value:v}=await rd.read();if(d)break;if(o+v.length>b.length){bad=9;throw 0}b.set(v,o);o+=v.length;part.set(key,[i,o]);wake();tell();if(got[i]){c.abort();break}}
+    if(!got[i]){if(o!=b.length)throw 0;got[i]=b;have+=o;left--}bad=0}
+   catch(e){if(!got[i]){bad++;if(!over&&bad<6)await new Promise(r=>setTimeout(r,400*bad))}}
+   clearTimeout(t);stops.delete(c);part.delete(key);busy[i]--;if(over)return;tell();if(bad>5)break}
+  live--;if(!left)end(0,new Blob(got));else if(!live)end(Error('no host'))};
+ for(const u of hosts(f)){work(u);work(u)}})}
+async function fetchFile(f,show){let b=await pull(f,show);if(f.gz)b=await new Response(b.stream().pipeThrough(new DecompressionStream('gzip'))).blob();
+ const h=[...new Uint8Array(await crypto.subtle.digest('SHA-256',await b.arrayBuffer()))].map(x=>x.toString(16).padStart(2,'0')).join('');if(h!=f.full)throw Error('sum');return new Blob([b],{type:f.type})}
+const kept={};
+const plain=h=>{const a=document.createElement('a');a.href=h;a.download='';a.dataset.plain=1;document.body.append(a);a.click();a.remove()};
+const save=(k,name)=>{const a=document.createElement('a');a.href=kept[k];a.download=name;a.dataset.plain=1;document.body.append(a);a.click();a.remove()};
+document.addEventListener('click',e=>{const a=e.target.closest('a[download]');if(!a||a.dataset.plain||e.button||e.ctrlKey||e.metaKey||e.shiftKey||e.altKey)return;
+ const k=a.pathname.endsWith('.exe')?'exe':'apk',f=FILES[k],name=a.pathname.split('/').pop();if(apart||(f.gz&&!window.DecompressionStream))return;
+ e.preventDefault();if(kept[k])return save(k,name);if(kept[k]===0)return;kept[k]=0;
+ const all=[...document.querySelectorAll('a.b[download]')].filter(x=>x.pathname==a.pathname),mb=(f.size/1e6).toFixed(1),t0=performance.now();let at=0;
+ const old=all.map(x=>x.querySelector('u').textContent),say=(t,p)=>all.forEach(x=>{x.classList.add('busy');x.style.setProperty('--g',p);x.querySelector('u').textContent=t});
+ const live=document.createElement('p');live.className='hush';live.setAttribute('role','status');live.textContent='Download started';document.body.append(live);
+ const show=p=>{const n=performance.now();if(n-at<150&&p<1)return;at=n;const s=(n-t0)/1000,l=s/p*(1-p);say(p<1?`${(p*mb).toFixed(1)} of ${mb} MB${s>3&&p>.02?', '+(l>90?Math.ceil(l/60)+' min':Math.ceil(l)+' s')+' left':''}`:'Checking the file',p)};
+ say('Starting',0);
+ fetchFile(f,show).then(b=>{kept[k]=URL.createObjectURL(b);save(k,name);say('Saved in Downloads',1);live.textContent='Download finished'},()=>{delete kept[k];all.forEach((x,i)=>{x.classList.remove('busy');x.querySelector('u').textContent=old[i]});live.textContent='Using the normal download';plain(a.href)})});
+addEventListener('beforeunload',e=>{if(Object.values(kept).includes(0))e.preventDefault()})}
+</script></body></html>
