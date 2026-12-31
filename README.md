@@ -12,8 +12,8 @@
 <img src="images/steps.png" alt="Open the app on both devices, scan the QR code, choose what to send" width="100%">
 
 <table><tr>
-<td width="72%"><img src="images/pc.webp" alt="Local Transfer on Windows, sending files to a phone"></td>
-<td width="28%"><img src="images/phone.webp" alt="Local Transfer on Android, receiving files"></td>
+<td width="72%"><img src="images/pc-2.webp" alt="Local Transfer on Windows, sending files to a phone"></td>
+<td width="28%"><img src="images/phone-2.webp" alt="Local Transfer on Android, receiving files"></td>
 </tr></table>
 
 ## Install
