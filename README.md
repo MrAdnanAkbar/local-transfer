@@ -5,7 +5,7 @@
 <a href="https://github.com/MrAdnanAkbar/local-transfer/raw/main/download/LocalTransfer.exe"><img src="images/windows.png" alt="Download for Windows" width="270"></a>
 </p>
 
-<p align="center"><b>Version 1.0.3</b> · Free · No sign-up · Uses no internet data to transfer<br>These buttons always give the newest version.</p>
+<p align="center"><b>Android and Windows: Version 1.0.3</b> · Free · No sign-up · Uses no internet data to transfer<br>These buttons always give the newest version.</p>
 
 <img src="images/features.png" alt="Original quality, whole folders, shared clipboard, browse devices, sorted files, private transfers" width="100%">
 
