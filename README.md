@@ -5,7 +5,7 @@
 <a href="https://github.com/MrAdnanAkbar/local-transfer/raw/main/download/LocalTransfer.exe"><img src="images/windows.png" alt="Download for Windows" width="270"></a>
 </p>
 
-<p align="center"><b>Version 1.0.2</b> · Free · No sign-up · Uses no internet data to transfer<br>These buttons always give the newest version.</p>
+<p align="center"><b>Version 1.0.3</b> · Free · No sign-up · Uses no internet data to transfer<br>These buttons always give the newest version.</p>
 
 <img src="images/features.png" alt="Original quality, whole folders, shared clipboard, browse devices, sorted files, private transfers" width="100%">
 
@@ -29,9 +29,9 @@ Your phone may show a warning because the app is not on the Play Store yet.
 
 <details open><summary><b>Windows</b> (10 or 11, 64-bit, 22 MB)</summary>
 
-1. Click **Download for Windows** above and open the file. There is no setup.
+1. Click **Download for Windows** above and open the file. Its icon then shows on your desktop and in the Start menu.
 2. If you see "Windows protected your PC", click **More info**, then **Run anyway**. Windows shows this for new apps that are not signed yet.
-3. If the firewall asks, allow **Private networks** so your phone can find the PC.
+3. If the firewall asks, tick **Private** and **Public**, then press **Allow access**.
 </details>
 
 **No WiFi?** Turn on one phone's hotspot and connect the other device to it. You can share files the same way, with or without a data package.
