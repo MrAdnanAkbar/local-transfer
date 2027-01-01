@@ -1,11 +1,11 @@
 <p align="center"><a href="https://mradnanakbar.github.io/local-transfer/"><img src="images/banner.png" alt="Local Transfer: send anything between your PC and phone" width="100%"></a></p>
 
 <p align="center">
-<a href="https://github.com/MrAdnanAkbar/local-transfer/raw/main/download/LocalTransfer-1.0.5.apk"><img src="images/android.png" alt="Download for Android" width="270"></a>
-<a href="https://github.com/MrAdnanAkbar/local-transfer/raw/main/download/LocalTransfer-1.0.5.exe"><img src="images/windows.png" alt="Download for Windows" width="270"></a>
+<a href="https://github.com/MrAdnanAkbar/local-transfer/raw/main/download/LocalTransfer-1.0.6.apk"><img src="images/android.png" alt="Download for Android" width="270"></a>
+<a href="https://github.com/MrAdnanAkbar/local-transfer/raw/main/download/LocalTransfer-1.0.6.exe"><img src="images/windows.png" alt="Download for Windows" width="270"></a>
 </p>
 
-<p align="center"><b>Android and Windows: Version 1.0.5</b> · Free · No sign-up · Uses no internet data to transfer<br>These buttons always give the newest version.</p>
+<p align="center"><b>Android and Windows: Version 1.0.6</b> · Free · No sign-up · Uses no internet data to transfer<br>These buttons always give the newest version.</p>
 
 <img src="images/features.png" alt="Original quality, whole folders, shared clipboard, browse devices, sorted files, private transfers" width="100%">
 
@@ -27,7 +27,7 @@
 Your phone may show a warning because the app is not on the Play Store yet.
 </details>
 
-<details open><summary><b>Windows</b> (10 or 11, 64-bit, 19 MB)</summary>
+<details open><summary><b>Windows</b> (10 or 11, 64-bit, 11.4 MB)</summary>
 
 1. Click **Download for Windows** above and open the file. Its icon then shows on your desktop and in the Start menu.
 2. If you see "Windows protected your PC", click **More info**, then **Run anyway**. Windows shows this for new apps that are not signed yet.
